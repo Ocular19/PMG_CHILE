@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T16:45:59.381959+00:00",
+  "fetched_at": "2026-11-29T20:08:02.414662+00:00",
   "name": "PFV Conguillio (Ex PMG Mirador)",
   "correlativo": 1741,
   "completition_status": 99,
@@ -286,10 +286,5 @@
   },
   "active_tasks": {},
   "first_seen": {},
-  "avance_prev": {
-    "completition_status": {
-      "antes": 96,
-      "changed_at": "2026-11-26T18:10:18.840606+00:00"
-    }
-  }
+  "avance_prev": {}
 }
