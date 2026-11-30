@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T14:40:48.285549+00:00",
+  "fetched_at": "2026-11-30T20:53:16.574140+00:00",
   "name": "PFV Conguillio (Ex PMG Mirador)",
   "correlativo": 1741,
   "completition_status": 99,
@@ -289,12 +289,12 @@
       "casilla": "SEO",
       "parent_group": null,
       "sub_panels": [
-        "Listado de Requerimientos\n0%\nSOLICITUD DE ENTRADA EN OPERACIÓN.\nEncargado: Departamento Conexiones\nI.1\nSolicitud de Entrada en Operación.\nI.1\nCarta de Entrada en Operación\n¿Qué estoy viendo?\n\nDescripción\n\nCarta de Solicitud de Entrada en Operación, incluyendo la Declaración Jurada del cumplimiento de las exigencias establecidas en la normativa vigente, de acuerdo al Artículo 28 del Anexo Técnico de Requisitos Técnicos Mínimos. La fecha de EO será la fecha de aprobación del último pendiente para revisión del Coordinador.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGCS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n01-12-2026\n\nHistorial de movimientos"
+        "Listado de Requerimientos\n50%\nSOLICITUD DE ENTRADA EN OPERACIÓN.\nEncargado: Departamento Conexiones\nI.1\nSolicitud de Entrada en Operación.\nI.1\nCarta de Entrada en Operación\n¿Qué estoy viendo?\n\nDescripción\n\nCarta de Respuesta a la Solicitud de Entrada en Operación\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nPlazo\n\n8 días hábiles\n\nFecha límite\n\n11-12-2026\n\nDepende de\n\nSolicitud de Entrada en Operación.\nHistorial de movimientos"
       ]
     }
   },
   "first_seen": {
-    "req6596ce4a36d9ef6d386a9702|Carta de Solicitud de Entrada en Operación, incluyendo la Declaración Jurada del cumplimiento de las exigencias establecidas en la normativa vigente, de acuerdo al Artículo 28 del Anexo Técnico de Requisitos Técnicos Mínimos. La fecha de EO será la fecha de aprobación del último pendiente para revisión del Coordinador.": "2026-11-30T14:40:48.285653+00:00"
+    "req6596ce4a36d9ef6d386a9702|Carta de Respuesta a la Solicitud de Entrada en Operación": "2026-11-30T20:53:16.574258+00:00"
   },
   "avance_prev": {}
 }

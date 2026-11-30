@@ -121,5 +121,19 @@
         "fecha_limite": "01-12-2026"
       }
     ]
+  },
+  {
+    "timestamp": "2026-11-30T20:53:16.575745+00:00",
+    "changes": [
+      "'SEO': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 11-12-2026)."
+    ],
+    "alerts": [
+      {
+        "casilla": "SEO",
+        "evento": "Avanzó de etapa",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "11-12-2026"
+      }
+    ]
   }
 ]

@@ -5,5 +5,11 @@
       "Casilla 'SEO' cambió de estado: pendiente -> en_curso",
       "'SEO': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 01-12-2026)."
     ]
+  },
+  {
+    "timestamp": "2026-11-30T20:53:16.575338+00:00",
+    "changes": [
+      "'SEO': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 11-12-2026)."
+    ]
   }
 ]
