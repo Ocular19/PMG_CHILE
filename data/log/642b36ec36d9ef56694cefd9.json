@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-10-22T23:01:20.563394+00:00",
-    "changes": [
-      "'VMD': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 19-11-2026)."
-    ],
-    "alerts": [
-      {
-        "casilla": "VMD",
-        "evento": "Avanzó de etapa",
-        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
-        "fecha_limite": "19-11-2026"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-10-29T18:13:30.294745+00:00",
     "changes": [
       "Casilla 'IT PES' cambió de estado: en_curso -> completado",
@@ -112,6 +98,27 @@
         "evento": "Cambió de estado (en_curso → completado)",
         "quien": "Sin acción pendiente (completada)",
         "fecha_limite": "-"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-30T14:40:48.286694+00:00",
+    "changes": [
+      "Casilla 'SEO' cambió de estado: pendiente -> en_curso",
+      "'SEO': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 01-12-2026)."
+    ],
+    "alerts": [
+      {
+        "casilla": "SEO",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "01-12-2026"
+      },
+      {
+        "casilla": "SEO",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "01-12-2026"
       }
     ]
   }
