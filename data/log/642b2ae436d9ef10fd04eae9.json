@@ -1,62 +1,5 @@
 [
   {
-    "timestamp": "2026-10-20T22:58:58.932476+00:00",
-    "changes": [
-      "Casilla 'PMax' cambió de estado: en_curso -> completado",
-      "Casilla 'PPyD' cambió de estado: en_curso -> completado",
-      "Casilla 'MT' cambió de estado: en_curso -> completado",
-      "Casilla 'REQUERIMIENTOS DE CONVERTIDORES' cambió de estado: en_curso -> completado",
-      "Casilla 'Modelos EMT' cambió de estado: en_curso -> completado",
-      "Avance general del proyecto: 89% → 95%."
-    ],
-    "alerts": [
-      {
-        "casilla": "PMax",
-        "evento": "Cambió de estado (en_curso → completado)",
-        "quien": "Sin acción pendiente (completada)",
-        "fecha_limite": "-"
-      },
-      {
-        "casilla": "PPyD",
-        "evento": "Cambió de estado (en_curso → completado)",
-        "quien": "Sin acción pendiente (completada)",
-        "fecha_limite": "-"
-      },
-      {
-        "casilla": "MT",
-        "evento": "Cambió de estado (en_curso → completado)",
-        "quien": "Sin acción pendiente (completada)",
-        "fecha_limite": "-"
-      },
-      {
-        "casilla": "REQUERIMIENTOS DE CONVERTIDORES",
-        "evento": "Cambió de estado (en_curso → completado)",
-        "quien": "Sin acción pendiente (completada)",
-        "fecha_limite": "-"
-      },
-      {
-        "casilla": "Modelos EMT",
-        "evento": "Cambió de estado (en_curso → completado)",
-        "quien": "Sin acción pendiente (completada)",
-        "fecha_limite": "-"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-22T23:01:10.073649+00:00",
-    "changes": [
-      "'VMD': avanzó de etapa — ahora Esperando que Grenergy cargue un documento (fecha límite 23-10-2026)."
-    ],
-    "alerts": [
-      {
-        "casilla": "VMD",
-        "evento": "Avanzó de etapa",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "23-10-2026"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-02T17:54:02.121162+00:00",
     "changes": [
       "'VMD': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 30-11-2026)."
@@ -161,6 +104,21 @@
         "evento": "Avanzó de etapa",
         "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
         "fecha_limite": "27-11-2026"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T16:40:54.803487+00:00",
+    "changes": [
+      "Casilla 'SEO' cambió de estado: en_curso -> completado",
+      "Avance general del proyecto: 99% → 100%."
+    ],
+    "alerts": [
+      {
+        "casilla": "SEO",
+        "evento": "Cambió de estado (en_curso → completado)",
+        "quien": "Sin acción pendiente (completada)",
+        "fecha_limite": "-"
       }
     ]
   }
