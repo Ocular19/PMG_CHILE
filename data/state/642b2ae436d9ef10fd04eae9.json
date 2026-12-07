@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T14:22:14.968106+00:00",
+  "fetched_at": "2026-12-07T21:28:16.655307+00:00",
   "name": "NI PMG Toledo (Ex Travesía)",
   "correlativo": 1721,
   "completition_status": 100,
@@ -286,10 +286,5 @@
   },
   "active_tasks": {},
   "first_seen": {},
-  "avance_prev": {
-    "completition_status": {
-      "antes": 99,
-      "changed_at": "2026-12-04T16:40:54.802691+00:00"
-    }
-  }
+  "avance_prev": {}
 }
