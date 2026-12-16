@@ -41,5 +41,20 @@
         "fecha_limite": "17-11-2026"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-16T20:54:14.006809+00:00",
+    "changes": [
+      "Casilla 'Cronograma' cambió de estado: en_curso -> completado",
+      "Avance general del proyecto: 74% → 75%."
+    ],
+    "alerts": [
+      {
+        "casilla": "Cronograma",
+        "evento": "Cambió de estado (en_curso → completado)",
+        "quien": "Sin acción pendiente (completada)",
+        "fecha_limite": "-"
+      }
+    ]
   }
 ]
