@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-11-11T22:29:58.816797+00:00",
-    "changes": [
-      "Casilla 'Pronósticos' cambió de estado: pendiente -> en_curso",
-      "'Pronósticos': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 18-11-2026)."
-    ],
-    "alerts": [
-      {
-        "casilla": "Pronósticos",
-        "evento": "Cambió de estado (pendiente → en_curso)",
-        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
-        "fecha_limite": "18-11-2026"
-      },
-      {
-        "casilla": "Pronósticos",
-        "evento": "Nuevo pendiente",
-        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
-        "fecha_limite": "18-11-2026"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-16T23:59:27.329520+00:00",
     "changes": [
       "Casilla 'Cronograma' cambió de estado: completado -> en_curso",
@@ -56,5 +35,13 @@
         "fecha_limite": "-"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-17T14:55:09.097751+00:00",
+    "changes": [
+      "Fecha estimada de Puesta en Servicio: 2026-11-30T00:00:00 → 2027-02-28T00:00:00.",
+      "Fecha estimada de Entrada en Operación: 2027-03-30T00:00:00 → 2027-05-31T00:00:00."
+    ],
+    "alerts": []
   }
 ]
