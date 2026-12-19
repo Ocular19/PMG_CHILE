@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16T20:54:14.006503+00:00",
-    "changes": [
-      "Casilla 'Cronograma' cambió de estado: en_curso -> completado",
-      "Avance general del proyecto: 74% → 75%."
-    ]
-  },
-  {
     "timestamp": "2026-12-17T14:55:09.097463+00:00",
     "changes": [
       "Fecha estimada de Puesta en Servicio: 2026-11-30T00:00:00 → 2027-02-28T00:00:00.",
