@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-22T18:56:32.059381+00:00",
+  "fetched_at": "2026-12-22T21:14:45.187650+00:00",
   "name": "PFV Conguillio (Ex PMG Mirador)",
   "correlativo": 1741,
-  "completition_status": 99,
+  "completition_status": 100,
   "completition_pes": 100,
   "service_estimate_date": "2026-04-27T00:00:00",
   "operative_estimate_date": "2027-01-17T00:00:00",
@@ -280,21 +280,16 @@
     },
     "req6596ce4a36d9ef6d386a9702": {
       "text": "SEO",
-      "state": "en_curso",
+      "state": "completado",
       "is_container": false
     }
   },
-  "active_tasks": {
-    "req6596ce4a36d9ef6d386a9702": {
-      "casilla": "SEO",
-      "parent_group": null,
-      "sub_panels": [
-        "Listado de Requerimientos\n50%\nSOLICITUD DE ENTRADA EN OPERACIÓN.\nEncargado: Departamento Conexiones\nI.1\nSolicitud de Entrada en Operación.\nI.1\nCarta de Entrada en Operación\n¿Qué estoy viendo?\n\nDescripción\n\nCarta de Respuesta a la Solicitud de Entrada en Operación\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nPlazo\n\n8 días hábiles\n\nFecha límite\n\n11-12-2026\n\nDepende de\n\nSolicitud de Entrada en Operación.\nHistorial de movimientos"
-      ]
+  "active_tasks": {},
+  "first_seen": {},
+  "avance_prev": {
+    "completition_status": {
+      "antes": 99,
+      "changed_at": "2026-12-22T21:14:45.187697+00:00"
     }
-  },
-  "first_seen": {
-    "req6596ce4a36d9ef6d386a9702|Carta de Respuesta a la Solicitud de Entrada en Operación": "2026-11-30T20:53:16.574258+00:00"
-  },
-  "avance_prev": {}
+  }
 }
